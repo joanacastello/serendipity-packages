@@ -3,18 +3,18 @@
   "latest": {
     "manifestVersion": 1,
     "contractVersion": "1.2.0",
-    "packageVersion": "2026.12.20-art.1",
+    "packageVersion": "2026.12.21-art.1",
     "edition": 2026,
     "phase": "art",
-    "generatedAt": "2026-12-20T13:26:12.965Z",
-    "sourceFingerprint": "5671fa65050744e8c95a52c739f3c4ead62da5f992d733032c912edfce2bc2d6",
+    "generatedAt": "2026-12-21T16:54:56.143Z",
+    "sourceFingerprint": "39a00615d3ea0093a5d887c9f81bc12f3d8fbff947779dd7c0be7487781f11c6",
     "rulesVersion": "1.1.0",
     "catalogSchemaVersion": 3,
     "minAppContractVersion": "1.2.0",
     "artifact": {
-      "fileName": "catalog-2026.12.20-art.1.sqlite",
-      "url": "https://github.com/joanacastello/serendipity-packages/releases/download/2026.12.20-art.1/catalog-2026.12.20-art.1.sqlite",
-      "sha256": "3f4d645851e2e39cb30e68195e825d1aa81eed8cb2b27724c5a04460cc7b2bb6",
+      "fileName": "catalog-2026.12.21-art.1.sqlite",
+      "url": "https://github.com/joanacastello/serendipity-packages/releases/download/2026.12.21-art.1/catalog-2026.12.21-art.1.sqlite",
+      "sha256": "d64732b4c150cf48109f023223c4c283da512bbf4e2b17d5e2abd5f459ca47c2",
       "bytes": 9400320
     },
     "counts": {
