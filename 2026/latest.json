@@ -3,19 +3,19 @@
   "latest": {
     "manifestVersion": 1,
     "contractVersion": "1.2.0",
-    "packageVersion": "2026.12.23-art.1",
+    "packageVersion": "2026.12.24-art.1",
     "edition": 2026,
     "phase": "art",
-    "generatedAt": "2026-12-23T14:56:10.515Z",
-    "sourceFingerprint": "9e683b2e9e44c8fe4a01804ec5ab665550ea11bdfbad28dd3041e64b9f91418f",
+    "generatedAt": "2026-12-24T14:53:05.605Z",
+    "sourceFingerprint": "651174f13faa62e928ce8347ed8e93830d7244fa4d2e93db245809b436703fc7",
     "rulesVersion": "1.1.0",
     "catalogSchemaVersion": 3,
     "minAppContractVersion": "1.2.0",
     "artifact": {
-      "fileName": "catalog-2026.12.23-art.1.sqlite",
-      "url": "https://github.com/joanacastello/serendipity-packages/releases/download/2026.12.23-art.1/catalog-2026.12.23-art.1.sqlite",
-      "sha256": "199507bc7363138e4892e6298b17de1c87e5bb0f350990345e0266325a0d7a78",
-      "bytes": 9396224
+      "fileName": "catalog-2026.12.24-art.1.sqlite",
+      "url": "https://github.com/joanacastello/serendipity-packages/releases/download/2026.12.24-art.1/catalog-2026.12.24-art.1.sqlite",
+      "sha256": "1ee884f6ed59e5d0b8f402b397faa1af1692105fa0db942875439fed7afaded6",
+      "bytes": 9400320
     },
     "counts": {
       "events": 3398,
@@ -23,7 +23,7 @@
       "camps": 1184,
       "art": 356,
       "campsWithLocation": 1178,
-      "artWithLocation": 328,
+      "artWithLocation": 339,
       "mapFeatures": 1214,
       "musicSets": 1603
     },
